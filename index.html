@@ -6,7 +6,7 @@
 <div class="toolbar"><strong>협업 대상 리스트 <small id="sync-status" style="display:block;font-weight:400;color:#647580;margin-top:5px">공유 데이터 연결 중…</small></strong><input id="search" type="search" placeholder="이름 검색 / 搜尋博主"></div><div class="tablewrap"><table><thead><tr><th>No.</th><th>인플루언서</th><th class="num">평균 조회수</th><th class="num">예상 조회수</th><th class="num">예상 저장수</th><th class="num">단가</th><th class="num">예상 CPV</th><th class="num">예상 저장 단가</th><th>브랜드</th><th>진행 형태</th><th>초안 제출</th><th>업로드 예정</th><th>진행상황</th><th>진행여부</th><th>방문 일시</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="note">* 단가는 KRW 기준. 예상 CPV = 단가 ÷ 예상 조회수, 예상 저장 단가 = 단가 ÷ 예상 저장수. 미확인 데이터는 — 표시.</p><footer>Independent working page · Original M.PLAYGROUND page remains unchanged</footer></main>
 <script>
-const data=[["大紫紫",null,null,null,800000,null,"우대포 블랙","12/29","12/30 또는 검수 통과 당일","12/21 12:00","dec2026-dazizi-udaepo"],["大紫紫",null,null,null,800000,null,"솥고집","12/30","12/31 (검수 통과 후)","12/22 12:00","dec2026-dazizi-sotgojip"]];
+const data=[["大紫紫",70425,null,null,800000,"6195c513000000001000cf9e","우대포 블랙","12/29","12/30 또는 검수 통과 당일","12/21 12:00","dec2026-dazizi-udaepo"],["大紫紫",70425,null,null,800000,"6195c513000000001000cf9e","솥고집","12/30","12/31 (검수 통과 후)","12/22 12:00","dec2026-dazizi-sotgojip"]];
 const API_URL="https://script.google.com/macros/s/AKfycbwIWxLpy4M2wq57SDUyGmHK5D9tJtRYRM6UCi5rzPXp0CWut5J7uTQLESkMzCluNgOmbA/exec";
 const sharedProgress=new Map();
 const pending=new Set();
